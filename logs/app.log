@@ -1,0 +1,17 @@
+2025-09-28 11:32:09,324 | ERROR | Failed to load image
+Traceback (most recent call last):
+  File "C:\code\GUI_app\app\ui\app_gui.py", line 138, in _on_load_image
+    img = Image.open(img_path)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\avolf\.conda\envs\gui_app\Lib\site-packages\PIL\Image.py", line 3513, in open
+    fp = builtins.open(filename, "rb")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '.'
+2025-09-28 11:32:14,763 | INFO | Loaded image: C:\Users\avolf\OneDrive\Pictures\1704508988_new_10..jpg
+2025-09-28 11:32:20,584 | INFO | Processing complete: 3 rows
+2025-09-28 11:32:28,121 | INFO | Loaded image: C:\Users\avolf\OneDrive\Pictures\1704508988_new_10..jpg
+2025-09-28 11:32:32,462 | INFO | Loaded image: C:\Users\avolf\OneDrive\Pictures\133921278568601549.jpg
+2025-09-28 11:32:33,355 | INFO | Loaded image: C:\Users\avolf\OneDrive\Pictures\133921278568601549.jpg
+2025-09-28 11:32:43,379 | INFO | Loaded image: C:\Users\avolf\OneDrive\Pictures\133921278568601549.jpg
+2025-09-28 11:32:46,119 | INFO | Loaded image: C:\Users\avolf\OneDrive\Pictures\133942070746071694.jpg
+2025-09-28 11:32:48,525 | INFO | Processing complete: 3 rows
